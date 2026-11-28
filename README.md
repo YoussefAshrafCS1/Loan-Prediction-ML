@@ -35,7 +35,7 @@ Reproduced from the current code with scikit-learn 1.9:
 | Decision Tree `max_depth=15` | 90.2% | 99.2% |
 | SVM, RBF `gamma=10` (overfit) | 70.5% | 100% |
 
-**Final model:** balanced Logistic Regression, chosen for its small train/validation gap. On the separate held-out file `test_data.csv` (77 rows) it scores **79.2% accuracy and 0.86 F1**.
+**Final model:** class-balanced Logistic Regression, the model `main.py` uses for the final evaluation and for live predictions. On the separate held-out file `test_data.csv` (77 rows) it scores **79.2% accuracy and 0.86 F1**.
 
 > The dataset is small (304 training rows), so validation scores vary noticeably between splits. The held-out test score is the more reliable figure.
 
